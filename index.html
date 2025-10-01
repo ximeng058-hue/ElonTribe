@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ElonTribe — Exploring the Future</title>
+  <meta name="description" content="ElonTribe: Updates on xAI, SpaceX, Neuralink, and frontier technologies." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; }
+    .glass { background: rgba(255,255,255,0.04); backdrop-filter: blur(8px); }
+  </style>
+</head>
+<body class="bg-black text-white antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-neutral-800 bg-black/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto flex justify-between items-center h-16 px-4">
+      <a href="#hero" class="font-bold text-lg tracking-wide">ElonTribe</a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#news" class="hover:underline">News</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 border rounded">Menu</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-4">
+      <a href="#projects" class="block py-2">Projects</a>
+      <a href="#news" class="block py-2">News</a>
+      <a href="#about" class="block py-2">About</a>
+      <a href="#contact" class="block py-2">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="max-w-6xl mx-auto px-4 py-20 text-center">
+    <h1 class="text-4xl sm:text-6xl font-extrabold">Exploring the Future</h1>
+    <p class="mt-6 text-lg text-neutral-400 max-w-2xl mx-auto">ElonTribe brings together insights and updates on xAI, SpaceX, and Neuralink — projects shaping the future of humanity through artificial intelligence, space exploration, and brain–computer interfaces.</p>
+    <div class="mt-8 flex justify-center gap-4">
+      <a href="#news" class="px-5 py-2 bg-white text-black font-medium rounded">Latest News</a>
+      <a href="#projects" class="px-5 py-2 border border-neutral-700 rounded">Explore Projects</a>
+    </div>
+    <div class="mt-12">
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1400&auto=format&fit=crop" alt="SpaceX rocket" class="mx-auto rounded-lg shadow-lg max-h-96 object-cover" />
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl font-bold text-center">Projects</h2>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <article class="p-6 glass rounded-xl border border-neutral-800">
+        <h3 class="text-xl font-semibold">xAI</h3>
+        <p class="mt-2 text-neutral-400">An AI research initiative focused on building systems that seek to understand the true nature of the universe.</p>
+      </article>
+      <article class="p-6 glass rounded-xl border border-neutral-800">
+        <h3 class="text-xl font-semibold">SpaceX</h3>
+        <p class="mt-2 text-neutral-400">Revolutionizing space travel with reusable rockets, Starship development, and missions to Mars and beyond.</p>
+      </article>
+      <article class="p-6 glass rounded-xl border border-neutral-800">
+        <h3 class="text-xl font-semibold">Neuralink</h3>
+        <p class="mt-2 text-neutral-400">Pioneering brain–computer interface technology to connect humans and machines seamlessly.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl font-bold text-center">Latest News</h2>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <article class="p-6 bg-neutral-900 rounded-xl border border-neutral-800">
+        <time class="text-xs text-neutral-500">Sep 30, 2025</time>
+        <h3 class="mt-2 font-semibold">Starship Test Flight Achieves Milestone</h3>
+        <p class="mt-2 text-neutral-400">SpaceX’s latest Starship prototype completed a successful suborbital flight, moving closer to orbital readiness.</p>
+      </article>
+      <article class="p-6 bg-neutral-900 rounded-xl border border-neutral-800">
+        <time class="text-xs text-neutral-500">Sep 28, 2025</time>
+        <h3 class="mt-2 font-semibold">xAI Announces New Breakthrough</h3>
+        <p class="mt-2 text-neutral-400">Researchers at xAI unveiled a new model designed to advance reasoning and problem-solving capabilities.</p>
+      </article>
+      <article class="p-6 bg-neutral-900 rounded-xl border border-neutral-800">
+        <time class="text-xs text-neutral-500">Sep 20, 2025</time>
+        <h3 class="mt-2 font-semibold">Neuralink Conducts First Human Trial</h3>
+        <p class="mt-2 text-neutral-400">The company announced the beginning of human trials for its brain–computer interface device under medical supervision.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-3xl mx-auto px-4 py-16 text-center text-neutral-400">
+    <h2 class="text-2xl font-bold text-white">About</h2>
+    <p class="mt-4">ElonTribe is an independent platform inspired by frontier technologies. We share curated updates and project overviews, with the goal of making the latest developments accessible to everyone interested in the future of AI, space, and neuroscience.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-3xl mx-auto px-4 py-16 text-center">
+    <h2 class="text-2xl font-bold">Contact</h2>
+    <p class="mt-4 text-neutral-400">Want to collaborate or share news? Send us a message.</p>
+    <form class="mt-6 flex flex-col gap-4" onsubmit="event.preventDefault(); alert('Demo only. Connect backend for real messages.');">
+      <input type="text" placeholder="Name" class="p-3 rounded bg-neutral-900 border border-neutral-800" />
+      <input type="email" placeholder="Email" class="p-3 rounded bg-neutral-900 border border-neutral-800" />
+      <textarea placeholder="Message" rows="4" class="p-3 rounded bg-neutral-900 border border-neutral-800"></textarea>
+      <button class="px-5 py-2 bg-white text-black font-medium rounded">Send</button>
+    </form>
+    <p class="mt-10 text-sm text-neutral-600">© 2025 ElonTribe. Independent template inspired by frontier tech.</p>
+  </section>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
